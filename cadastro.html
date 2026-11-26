@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - MORANA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-cadastro">
+
+  <img src="./media/cadastro.png" alt="Cadastro" class="imagem cadastro-imagem">
+
+  <div class="conteudo cadastro-conteudo">
+
+    <header class="cadastro-cabecalho">
+      <h1 class="titulo-secao">Crie uma conta</h1>
+      <h2 class="cadastro-subtitulo">Descubra joias no nosso site</h2>
+    </header>
+
+    <main>
+      <form action="index.html" method="post" class="cadastro-form">
+
+        <div class="campo-grupo">
+          <label for="nome" class="campo-label">Nome:</label>
+          <input type="text" id="nome" name="nome" required class="campo-input">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="email" class="campo-label">E-mail:</label>
+          <input type="email" id="email" name="email" required class="campo-input">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="Senha" class="campo-label">Senha:</label>
+          <input type="password" id="Senha" name="Senha" required class="campo-input">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="confirmar_senha" class="campo-label">Confirme sua senha:</label>
+          <input type="password" id="confirmar_senha" name="confirmar_senha" required class="campo-input">
+        </div>
+
+        <button type="submit" class="btn btn-escuro btn-largura-total">Criar Conta</button>
+
+        <p class="cadastro-rodape-form texto-suave">
+          Já tem uma conta?
+          <a href="login.html" class="cadastro-link-login">Faça login</a>
+        </p>
+
+      </form>
+    </main>
+
+  </div>
+
+</body>
+</html>
