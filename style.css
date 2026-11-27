@@ -91,7 +91,6 @@ main { flex-grow: 1; }
   color: #1C1C1C;
 }
 
-/* Botões */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -126,7 +125,6 @@ main { flex-grow: 1; }
 
 .btn-largura-total { width: 100%; }
 
-/* Cabeçalho */
 .cabecalho {
   position: sticky;
   top: 0;
@@ -194,7 +192,6 @@ main { flex-grow: 1; }
   justify-content: center;
 }
 
-/* Hero & Benefícios */
 .hero {
   background-color: #EFECE6;
   overflow: hidden;
@@ -287,7 +284,6 @@ main { flex-grow: 1; }
   margin-top: 4px;
 }
 
-/* Produtos, Catálogo e Detalhe */
 .cabecalho-secao {
   display: flex;
   justify-content: space-between;
@@ -487,7 +483,6 @@ main { flex-grow: 1; }
   color: #ffffff;
 }
 
-/* Assinatura, Sobre, Contato & Carrinho */
 .banner-assinatura {
   background-color: #EFECE6;
   border: 1px solid #E2DDD5;
